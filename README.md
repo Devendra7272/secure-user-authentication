@@ -226,7 +226,7 @@ Through this project, I gained practical experience with:
 Java Full Stack Developer
 LinkedIn: *(https://www.linkedin.com/in/devendra-salunke-97274b365/)*
 
-GitHub: @Devendra7272
+GitHub:(https://github.com/Devendra7272)
 ---
 
 ## ⭐ Support
