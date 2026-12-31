@@ -221,12 +221,12 @@ Through this project, I gained practical experience with:
 
 ## 👨‍💻 Author
 
-**Darshan Salunke**
+**Devendra Salunke**
 
 Java Full Stack Developer
-LinkedIn: *(www.linkedin.com/in/darshan-salunke-2aa0bb255)*
+LinkedIn: *(https://www.linkedin.com/in/devendra-salunke-97274b365/)*
 
-GitHub: *(https://github.com/Dars517)*
+GitHub: *(https://github.com/Devendra7272)*
 
 ---
 
